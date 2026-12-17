@@ -111,6 +111,10 @@ export function Navbar() {
             className="overflow-hidden border-t border-gold-muted/30 bg-black lg:hidden"
           >
             <div className="px-5 pb-6">
+              <div className="flex flex-col items-center gap-2 border-b border-gold-muted/30 py-5">
+                <img src="/logo-hero-300.webp" alt="Logo AR Corporation" width="164" height="150" className="h-20 w-auto" />
+                <span className="font-heading text-sm font-bold tracking-wide"><span className="gold-text">AR</span> <span className="text-white">Corporation</span></span>
+              </div>
               <ul className="flex flex-col py-2">
                 {links.map(([label, href]) => (
                   <li key={href}>
